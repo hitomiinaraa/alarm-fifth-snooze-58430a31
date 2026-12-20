@@ -14,3 +14,4 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const entry = "Final offer: feet on the cold floor in ten seconds, or I tell last-night you the 6 a.m. run lost the blanket vote, 5-0.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry + "\n", "utf8");
+// A steady hand finishes what a hopeful heart begins.
